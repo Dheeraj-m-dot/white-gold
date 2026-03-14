@@ -1,0 +1,33 @@
+ /* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+    color: #fff;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body{
+  background-color: #111;
+}
+
+
+.p1{
+  padding: 20px 10px;
+  margin:20px;
+  width:100px;
+  color:grey;
+}
+h1{
+  width:fit-content;
+  background-color: rgb(158, 139, 58);
+  font-size: 100px;
+  padding:10px 70px;
+  margin-left: 45px; 
+ border:5px solid pink;
+
+} */

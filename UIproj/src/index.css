@@ -1,0 +1,11 @@
+ @import "tailwindcss";
+ 
+  #right::-webkit-scrollbar {
+  display: none;
+}
+
+#right {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+ 
